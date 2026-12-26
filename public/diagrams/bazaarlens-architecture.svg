@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="372" viewBox="0 0 1000 372" role="img" aria-labelledby="t d">
+<title id="t">BazaarLens: evidence-first research pipeline</title>
+<desc id="d">Filings flow through manifest verification, extraction and a Decimal metrics engine into SQLite. Analyst queries retrieve an evidence packet, Gemini drafts a brief, and a deterministic verifier (V-01 to V-07) checks every claim before it is shown with page-level evidence.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#8B9BB4"/></marker>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1A2540"/></pattern>
+</defs>
+<rect width="1000" height="372" rx="14" fill="#0B1020"/>
+<rect width="1000" height="372" rx="14" fill="url(#dots)" opacity="0.7"/>
+<rect x="0.5" y="0.5" width="999" height="371" rx="14" fill="none" stroke="#22304D"/>
+<text x="24" y="34" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">BazaarLens: evidence-first research pipeline</text>
+<text x="24" y="53" fill="#8B9BB4" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">FastAPI + Python backend | Next.js + TypeScript frontend | scrypt auth, CSRF, RBAC</text>
+<rect x="900.5" y="27" width="10" height="10" rx="2.5" fill="#CBD5E1"/><text x="915.5" y="36" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">interface</text>
+<rect x="848.8" y="27" width="10" height="10" rx="2.5" fill="#64748B"/><text x="863.8" y="36" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">data</text>
+<rect x="743.6" y="27" width="10" height="10" rx="2.5" fill="#22D3EE"/><text x="758.6" y="36" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">deterministic</text>
+<rect x="650.2" y="27" width="10" height="10" rx="2.5" fill="#818CF8"/><text x="665.2" y="36" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">model / LLM</text>
+<path d="M196.0,124.0 H218.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M390.0,124.0 H412.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M584.0,124.0 H606.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M778.0,124.0 H800.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M196.0,276.0 H218.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M390.0,276.0 H412.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M584.0,276.0 H606.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M778.0,276.0 H800.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M851.6,164.0 V200.0 H304.0 V236.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M726.4,236.0 V200.0 H920.4 V164.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)" stroke-dasharray="4 4"/>
+<g>
+<rect x="24" y="84" width="172" height="80" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="24" y="94" width="3" height="60" rx="1.5" fill="#64748B"/>
+<text x="38" y="113.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Primary filings</text>
+<text x="38" y="130.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Annual reports, results,</text>
+<text x="38" y="146.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">SHA-256 manifest</text>
+</g>
+<g>
+<rect x="218" y="84" width="172" height="80" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="218" y="94" width="3" height="60" rx="1.5" fill="#22D3EE"/>
+<text x="232" y="113.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Ingestion + triage</text>
+<text x="232" y="130.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Manifest verification,</text>
+<text x="232" y="146.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">scanned-page quarantine</text>
+</g>
+<g>
+<rect x="412" y="84" width="172" height="80" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="412" y="94" width="3" height="60" rx="1.5" fill="#22D3EE"/>
+<text x="426" y="113.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Extraction</text>
+<text x="426" y="130.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">PyMuPDF + pdfplumber,</text>
+<text x="426" y="146.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Indian unit normalisation</text>
+</g>
+<g>
+<rect x="606" y="84" width="172" height="80" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="606" y="94" width="3" height="60" rx="1.5" fill="#22D3EE"/>
+<text x="620" y="113.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Metrics engine</text>
+<text x="620" y="130.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Decimal arithmetic,</text>
+<text x="620" y="146.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">formula lineage</text>
+</g>
+<g>
+<rect x="800" y="84" width="172" height="80" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="800" y="94" width="3" height="60" rx="1.5" fill="#64748B"/>
+<text x="814" y="113.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">SQLite Schema v5</text>
+<text x="814" y="130.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">WAL, STRICT, FTS5,</text>
+<text x="814" y="146.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">immutability triggers</text>
+</g>
+<g>
+<rect x="24" y="236" width="172" height="80" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="24" y="246" width="3" height="60" rx="1.5" fill="#CBD5E1"/>
+<text x="38" y="265.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Next.js workspace</text>
+<text x="38" y="282.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Authenticated analyst</text>
+<text x="38" y="298.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">research query</text>
+</g>
+<g>
+<rect x="218" y="236" width="172" height="80" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="218" y="246" width="3" height="60" rx="1.5" fill="#22D3EE"/>
+<text x="232" y="265.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Retrieval</text>
+<text x="232" y="282.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Scoped SQL + FTS5</text>
+<text x="232" y="298.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">-&gt; evidence packet</text>
+</g>
+<g>
+<rect x="412" y="236" width="172" height="80" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="412" y="246" width="3" height="60" rx="1.5" fill="#818CF8"/>
+<text x="426" y="265.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Gemini synthesis</text>
+<text x="426" y="282.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Bounded, sequential,</text>
+<text x="426" y="298.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">schema-constrained JSON</text>
+</g>
+<g>
+<rect x="606" y="236" width="172" height="80" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="606" y="246" width="3" height="60" rx="1.5" fill="#22D3EE"/>
+<text x="620" y="265.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Verifier V-01..V-07</text>
+<text x="620" y="282.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Provenance, periods,</text>
+<text x="620" y="298.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">basis, non-advisory</text>
+</g>
+<g>
+<rect x="800" y="236" width="172" height="80" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="800" y="246" width="3" height="60" rx="1.5" fill="#CBD5E1"/>
+<text x="814" y="265.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Verified brief</text>
+<text x="814" y="282.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Claim -&gt; page-level</text>
+<text x="814" y="298.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">bounding-box evidence</text>
+</g>
+<text x="24" y="354" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-style="italic">Implemented and verified for one company (Infosys). L&amp;T onboarding and gold-set evaluation are pending.</text>
+</svg>

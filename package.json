@@ -1,0 +1,46 @@
+{
+  "name": "chaitanya-vishnoi-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Personal portfolio website of Chaitanya Vishnoi — Applied AI Engineer, IIT Kanpur '27.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/run-next.mjs dev",
+    "dev:iitk": "node scripts/run-next.mjs dev --target=iitk",
+    "build": "node scripts/build-target.mjs iitk",
+    "build:iitk": "node scripts/build-target.mjs iitk",
+    "build:ghpages": "node scripts/build-target.mjs ghpages",
+    "build:all": "node scripts/build-target.mjs iitk && node scripts/build-target.mjs ghpages",
+    "typecheck": "node scripts/run-tool.mjs tsc --noEmit",
+    "lint": "node scripts/run-next.mjs lint",
+    "verify": "node scripts/verify-export.mjs",
+    "preview:iitk": "node scripts/serve-static.mjs iitk",
+    "preview:ghpages": "node scripts/serve-static.mjs ghpages"
+  },
+  "dependencies": {
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/ibm-plex-sans": "^5.3.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.0.0",
+    "lucide-react": "^0.475.0",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.2.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.20.0",
+    "eslint-config-next": "^15.3.0",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.3"
+  }
+}

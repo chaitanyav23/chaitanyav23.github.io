@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Next.js build outputs
+.next/
+.next-*/
+out/
+out-ghpages/
+
+# Local Astro preservation archive (never push or publish)
+.preservation/
+
+# Temporary QA captures
+qa-screenshots/
+
+# Environment & local files
+.env
+.env.*
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+*.log

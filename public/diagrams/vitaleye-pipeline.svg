@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="336" viewBox="0 0 1000 336" role="img" aria-labelledby="t d">
+<title id="t">VitalEye: contactless vital-sign estimation (rPPG)</title>
+<desc id="d">Uploaded video is tracked with YOLOv8, skin regions are isolated with YCbCr masking, and a causal 10-second sliding window feeds PhysFormerX, whose rPPG signal is converted to heart and respiratory rate.</desc>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#8B9BB4"/></marker>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1A2540"/></pattern>
+</defs>
+<rect width="1000" height="336" rx="14" fill="#0B1020"/>
+<rect width="1000" height="336" rx="14" fill="url(#dots)" opacity="0.7"/>
+<rect x="0.5" y="0.5" width="999" height="335" rx="14" fill="none" stroke="#22304D"/>
+<text x="24" y="34" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">VitalEye: contactless vital-sign estimation (rPPG)</text>
+<text x="24" y="53" fill="#8B9BB4" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5">PyTorch | Ultralytics YOLOv8 | OpenCV | OpenVINO | Gradio | Hugging Face Spaces</text>
+<rect x="900.5" y="27" width="10" height="10" rx="2.5" fill="#CBD5E1"/><text x="915.5" y="36" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">interface</text>
+<rect x="848.8" y="27" width="10" height="10" rx="2.5" fill="#64748B"/><text x="863.8" y="36" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">data</text>
+<rect x="743.6" y="27" width="10" height="10" rx="2.5" fill="#22D3EE"/><text x="758.6" y="36" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">deterministic</text>
+<rect x="650.2" y="27" width="10" height="10" rx="2.5" fill="#818CF8"/><text x="665.2" y="36" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">model / LLM</text>
+<path d="M244.0,122.0 H264.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M484.0,122.0 H504.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M724.0,122.0 H744.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M854.0,164.0 V206.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M744.0,248.0 H724.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<path d="M504.0,248.0 H484.0" fill="none" stroke="#8B9BB4" stroke-width="1.3" stroke-linejoin="round" marker-end="url(#arr)"/>
+<g>
+<rect x="24" y="80" width="220" height="84" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="24" y="90" width="3" height="64" rx="1.5" fill="#CBD5E1"/>
+<text x="38" y="111.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Video upload</text>
+<text x="38" y="128.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Gradio interface,</text>
+<text x="38" y="144.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">standard RGB video</text>
+</g>
+<g>
+<rect x="264" y="80" width="220" height="84" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="264" y="90" width="3" height="64" rx="1.5" fill="#818CF8"/>
+<text x="278" y="111.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">YOLOv8 ROI tracking</text>
+<text x="278" y="128.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">OneEuro + EMA box smoothing,</text>
+<text x="278" y="144.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">OpenVINO export on CPU</text>
+</g>
+<g>
+<rect x="504" y="80" width="220" height="84" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="504" y="90" width="3" height="64" rx="1.5" fill="#22D3EE"/>
+<text x="518" y="111.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Skin-region preprocessing</text>
+<text x="518" y="128.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">YCbCr masking,</text>
+<text x="518" y="144.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">RGB + frame-difference input</text>
+</g>
+<g>
+<rect x="744" y="80" width="220" height="84" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="744" y="90" width="3" height="64" rx="1.5" fill="#22D3EE"/>
+<text x="758" y="111.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Causal sliding window</text>
+<text x="758" y="128.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">10 s window, 1 s stride,</text>
+<text x="758" y="144.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">continuous estimates</text>
+</g>
+<g>
+<rect x="24" y="206" width="220" height="84" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="24" y="216" width="3" height="64" rx="1.5" fill="#22D3EE"/>
+<text x="38" y="237.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Training objective</text>
+<text x="38" y="254.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Neg-Pearson + frequency CE</text>
+<text x="38" y="270.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">+ Smooth-L1 (offline)</text>
+</g>
+<g>
+<rect x="264" y="206" width="220" height="84" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="264" y="216" width="3" height="64" rx="1.5" fill="#CBD5E1"/>
+<text x="278" y="237.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Outputs</text>
+<text x="278" y="254.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Annotated video, rPPG</text>
+<text x="278" y="270.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">waveform, HR / RR</text>
+</g>
+<g>
+<rect x="504" y="206" width="220" height="84" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="504" y="216" width="3" height="64" rx="1.5" fill="#22D3EE"/>
+<text x="518" y="237.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Spectral estimation</text>
+<text x="518" y="254.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Heart rate (BPM),</text>
+<text x="518" y="270.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">respiratory rate (BRPM)</text>
+</g>
+<g>
+<rect x="744" y="206" width="220" height="84" rx="9" fill="#111A2E" stroke="#22304D" stroke-width="1"/>
+<rect x="744" y="216" width="3" height="64" rx="1.5" fill="#818CF8"/>
+<text x="758" y="237.5" fill="#E6EDF7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">PhysFormerX</text>
+<text x="758" y="254.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">3D residual CNN + SE</text>
+<text x="758" y="270.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">attention -&gt; rPPG signal</text>
+</g>
+<text x="24" y="318" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-style="italic">CS776 group project. Research prototype; not a medical device.</text>
+</svg>
