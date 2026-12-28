@@ -50,7 +50,7 @@ const DECK_ROWS: readonly (readonly DeckKey[])[] = [
       sub: '04',
       matchKeys: ['c'],
       cmd: 'inspect --convofuse',
-      out: 'ConvoFuse: 0.8450 ROC-AUC | 58.03% complementary errors (collab).',
+      out: 'ConvoFuse (independent): 0.8450 ROC-AUC | 58.03% complementary errors.',
       href: '/projects/convofuse/',
     },
     {

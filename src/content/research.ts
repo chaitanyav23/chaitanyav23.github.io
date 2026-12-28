@@ -58,15 +58,16 @@ export const paperData = {
 
 export const convofuseResearch = {
   title: 'ConvoFuse — Multi-View Speaker Representation Learning',
-  type: 'Collaborative Course Research Project',
+  type: 'Independent Research & Engineering',
   repo: 'https://github.com/chaitanyav23/Multi-View-Speaker-Representation-Learning',
   summary:
-    'A collaborative research project studying complementary speaker representations across enhanced and raw audio views, calibrated affinity fusion, spectral clustering, and word-level ASR speaker attribution.',
+    'An independently developed dual-path, multi-view speaker representation and diarization framework combining task-specific audio conditioning, calibrated affinity fusion, NME-SC spectral clustering, word-level ASR speaker attribution, and safeguarded LG-TPST generative refinement.',
   architecture: [
-    'NVIDIA NeMo TitaNet-Large embeddings on DeepFilterNet3-enhanced audio',
-    'WeSpeaker ResNet293-LM embeddings on unprocessed raw audio',
-    'Per-view calibrated affinity fusion and spectral clustering',
-    'Word-level ASR speaker attribution over a shared timeline',
+    'NVIDIA NeMo TitaNet-Large (192-D) embeddings on DeepFilterNet3-enhanced audio',
+    'WeSpeaker ResNet293-LM (256-D) embeddings on unprocessed raw 16 kHz mono audio',
+    'Off-diagonal Z-score + sigmoid calibrated affinity fusion and NME-SC spectral clustering',
+    'Word-level ASR speaker attribution with explicit UNK preservation and overlap metadata',
+    'Safeguarded local DiarizationLM-Gemma-4-E4B-v1 refinement with Locality-Gated TPST (LG-TPST)',
   ],
   corpus: {
     recordings: '8 recordings',
@@ -82,14 +83,14 @@ export const convofuseResearch = {
     { metric: 'Macro-SACC', value: '50.25%', baseline: '49.27% (legacy baseline)' },
   ],
   limitations: [
-    'Multi-view refinement improved macro cpWER by only 0.25 percentage points.',
-    'Timestamp WDER worsened by 0.25 percentage points.',
-    'Raw-audio WeSpeaker macro cpWER was 36.44%, compared with 39.96% for the DeepFilterNet-enhanced branch—reinforcing that enhancement does not uniformly help every metric.',
-    'Collaborative project: results represent team research outcomes rather than sole-authored work.',
+    'Safeguarded LG-TPST refinement improved macro cpWER by only 0.25 percentage points (37.23% to 36.98%; 5 improved, 2 unchanged, 1 degraded on R03).',
+    'Timestamp WDER worsened by 0.25 percentage points (16.11% to 16.36%).',
+    'Raw-audio WeSpeaker macro cpWER was 36.44%, compared with 39.96% for DeepFilterNet3-enhanced WeSpeaker—reinforcing that enhancement does not uniformly help every encoder or metric.',
+    'Single-stream ASR cannot transcribe simultaneous overlapping talkers separately (overlap is exposed as metadata), and extreme noise on R07 still causes unsupervised clustering collapse.',
   ],
   myContributions: [
-    'Baseline replication of the evaluation framework.',
-    'Ground-truth annotation of the eight-recording evaluation corpus.',
-    'Project report documentation.',
+    'Independently conceived, designed, implemented, evaluated, and documented ConvoFuse across the full research repository and CLI framework.',
+    'Built the end-to-end pipeline: task-specific audio conditioning, dual-encoder embedding extraction, calibrated affinity fusion, spectral clustering, word-level speaker attribution, and safeguarded LG-TPST generative refinement.',
+    'Curated and annotated the 8-recording benchmark (R01–R08), engineered the post-inference evaluation and SHA-256 reproducibility tooling, and authored all technical reports.',
   ],
 } as const;

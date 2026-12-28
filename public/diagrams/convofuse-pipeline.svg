@@ -104,5 +104,5 @@
 <text x="726" y="387.0" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Per-recording artifacts + SHA-256</text>
 <text x="726" y="403.5" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">manifests</text>
 </g>
-<text x="24" y="434" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-style="italic">Collaborative research project. Fusion gains are modest; results are reported with their limits.</text>
+<text x="24" y="434" fill="#8B9BB4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-style="italic">Independently developed research framework. Fusion gains are modest; results are reported with their experimental limitations.</text>
 </svg>

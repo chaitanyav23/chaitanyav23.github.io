@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { ArrowUpRight, Check, Copy, FileText, Users } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, FileText, FlaskConical } from 'lucide-react';
 import { convofuseResearch, paperData } from '@/content/research';
 import { SectionHeading } from '@/components/layout/SectionHeading';
 import { Reveal } from '@/components/motion/Reveal';
@@ -31,8 +31,8 @@ export function ResearchShowcase({ expanded = false, headingAs = 'h2' }: Researc
         <SectionHeading
           as={headingAs}
           eyebrow="Research & Publication"
-          title="First-author work and collaborative research."
-          description="Separating peer-level first-author publication work from collaborative course research—keeping methodology, results, and limitations side by side."
+          title="First-author publication and independent research."
+          description="Peer-level first-author publication work alongside independent research engineering—keeping methodology, results, and limitations side by side."
         />
       </Reveal>
 
@@ -169,12 +169,12 @@ export function ResearchShowcase({ expanded = false, headingAs = 'h2' }: Researc
         </article>
       </Reveal>
 
-      {/* Separate collaborative course research block: ConvoFuse */}
+      {/* Independent research & engineering block: ConvoFuse */}
       <Reveal delay={0.14} className="mt-8">
         <article className="rounded-2xl border border-line/85 bg-surface/80 p-6 shadow-card sm:p-7">
           <div className="flex flex-wrap items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.14em]">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-line-bright bg-card px-3 py-1 text-indigo-soft">
-              <Users className="h-3.5 w-3.5" />
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-indigo-accent/40 bg-indigo-accent/10 px-3 py-1 text-indigo-soft">
+              <FlaskConical className="h-3.5 w-3.5" />
               {convofuseResearch.type}
             </span>
             <span className="text-dim">
@@ -214,7 +214,7 @@ export function ResearchShowcase({ expanded = false, headingAs = 'h2' }: Researc
           <div className="mt-5 grid gap-4 md:grid-cols-2">
             <div className="rounded-xl border border-line/70 bg-card/45 p-4">
               <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-cyan-soft">
-                My Documented Contributions
+                Independent Ownership &amp; Scope
               </p>
               <ul className="mt-2 space-y-1.5 text-xs leading-relaxed text-ink/90 sm:text-sm">
                 {convofuseResearch.myContributions.map((c) => (

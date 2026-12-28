@@ -114,7 +114,7 @@ export function CaseStudyView({ project, prev, next }: CaseStudyViewProps) {
           </nav>
         </aside>
 
-        <div className="space-y-10 lg:col-span-9">
+        <div className="min-w-0 space-y-10 lg:col-span-9">
           {/* Diagram / Interactive Pipeline */}
           {(project.interactiveDiagram || project.cardDiagram) && (
             <Reveal>
